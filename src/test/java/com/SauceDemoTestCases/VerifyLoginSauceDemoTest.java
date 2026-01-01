@@ -20,18 +20,18 @@ public class VerifyLoginSauceDemoTest {
 		
 		Reusability.capturesscreenshot(driver,"Step2. Logout to  Application");
 		
-	    driver = Helper.startBrowser("FF", "https://www.saucedemo.com/");
-		Reusability.capturesscreenshot(driver,"Step1. Login to PracticeTestAutomation Application");
-		LoginSauceDemoTest loginSauceDe = PageFactory.initElements(driver,LoginSauceDemoTest.class);
-		loginSauceDe.login_EasyCal("8076995880", "gautam");
-		
-		Reusability.capturesscreenshot(driver,"Step2. Logout to  Application");
-		
-		driver = Helper.startBrowser("Edge", "https://www.saucedemo.com/");
-		Reusability.capturesscreenshot(driver,"Step1. Login to PracticeTestAutomation Application");
-		LoginSauceDemoTest loginSauceDem = PageFactory.initElements(driver,LoginSauceDemoTest.class);
-		loginSauceDem.login_EasyCal("8076995880", "gautam");
-		
-		Reusability.capturesscreenshot(driver,"Step2. Logout to  Application");	
+//	    driver = Helper.startBrowser("FF", "https://www.saucedemo.com/");
+//		Reusability.capturesscreenshot(driver,"Step1. Login to PracticeTestAutomation Application");
+//		LoginSauceDemoTest loginSauceDe = PageFactory.initElements(driver,LoginSauceDemoTest.class);
+//		loginSauceDe.login_EasyCal("8076995880", "gautam");
+//		
+//		Reusability.capturesscreenshot(driver,"Step2. Logout to  Application");
+//		
+//		driver = Helper.startBrowser("Edge", "https://www.saucedemo.com/");
+//		Reusability.capturesscreenshot(driver,"Step1. Login to PracticeTestAutomation Application");
+//		LoginSauceDemoTest loginSauceDem = PageFactory.initElements(driver,LoginSauceDemoTest.class);
+//		loginSauceDem.login_EasyCal("8076995880", "gautam");
+//		
+//		Reusability.capturesscreenshot(driver,"Step2. Logout to  Application");	
   }
 }

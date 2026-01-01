@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-12-30T23:28:52 IST" name="Surefire suite" finished-at="2025-12-30T23:29:17 IST" duration-ms="25025">
+  <suite started-at="2026-01-01T16:10:16 IST" name="Surefire suite" finished-at="2026-01-01T16:10:23 IST" duration-ms="6665">
     <groups>
     </groups>
-    <test started-at="2025-12-30T23:28:52 IST" name="Surefire test" finished-at="2025-12-30T23:29:17 IST" duration-ms="25025">
+    <test started-at="2026-01-01T16:10:16 IST" name="Surefire test" finished-at="2026-01-01T16:10:23 IST" duration-ms="6665">
       <class name="com.SauceDemoTestCases.VerifyLoginSauceDemoTest">
-        <test-method signature="CheckValidUser()[pri:0, instance:com.SauceDemoTestCases.VerifyLoginSauceDemoTest@17a87e37]" started-at="2025-12-30T23:28:52 IST" name="CheckValidUser" finished-at="2025-12-30T23:29:17 IST" duration-ms="24800" status="PASS">
+        <test-method signature="CheckValidUser()[pri:0, instance:com.SauceDemoTestCases.VerifyLoginSauceDemoTest@17a87e37]" started-at="2026-01-01T16:10:16 IST" name="CheckValidUser" finished-at="2026-01-01T16:10:23 IST" duration-ms="6491" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- CheckValidUser -->
